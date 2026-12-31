@@ -12,7 +12,7 @@ Full-stack, blockchain and AI engineer with 5 years of experience building web a
 
 ## Current work
 
-I'm **Head of Technology at a GCC marketplace**, leading the web and mobile teams behind production Next.js and NestJS platforms.
+I'm **Head of Technology at LilBay Marketplace AB**, a Sweden-based company running two projects: **LilBay**, a European marketplace, and **SalaamGCC**, for the GCC and MENA. I lead the web and mobile teams behind production Next.js and NestJS platforms.
 
 Before that, I spent three years at **NonceBlox** (March 2022 – February 2025), going from engineer to manager. I became a team lead in January 2023 and hired 10+ engineers.
 
@@ -45,7 +45,7 @@ Before that, I spent three years at **NonceBlox** (March 2022 – February 2025)
 
 ## Selected work
 
-- **Production AI:** Shipped AI import, listing-correction and search features to production.
+- **Production AI:** Shipped AI features for import, listing updates, and search to production.
 - **Payments and backend:** Worked on Stripe subscriptions, payments and promo codes, and migrated a legacy backend to NestJS.
 - **Smart contracts:** Built token, staking and airdrop contracts in Solidity.
 
